@@ -1,0 +1,54 @@
+Numbers1:1   O Senhor falou a Moisés no deserto do Sinai, na tenda da revelação, no primeiro dia do segundo mês, no segundo ano depois da saída dos israelitas da terra do Egito:" 
+Numbers1:2 Fazei uma contagem de toda a comunidade dos israelitas, segundo suas famílias, segundo a casa de seus pais, com os nomes de todos os homens, um por um." 
+Numbers1:3 Tu e Arão os contareis, segundo seus exércitos: os da idade de vinte anos para cima, isto é, todos os de Israel que podem sair à guerra." 
+Numbers1:4 De cada tribo, um homem que seja chefe da casa de seus pais vos auxiliará." 
+Numbers1:5 Estes são os nomes dos homens que vos auxiliarão: de Rúben, Elizur, filho de Sedeur;" 
+Numbers1:6 de Simeão, Selumiel, filho de Zurisadai;" 
+Numbers1:7 de Judá, Nasom, filho de Aminadabe;" 
+Numbers1:8 de Issacar, Netanel, filho de Zuar;" 
+Numbers1:9 de Zebulom, Eliabe, filho de Helom;" 
+Numbers1:10 dos filhos de José: de Efraim, Elisama, filho de Amiúde; de Manassés, Gamaliel, filho de Pedazur;" 
+Numbers1:11 de Benjamim, Abidã, filho de Gideoni;" 
+Numbers1:12 de Dã, Aiezer, filho de Amisadai;" 
+Numbers1:13 de Aser, Pagiel, filho de Ocrã;" 
+Numbers1:14 de Gade, Eliasafe, filho de Deuel;" 
+Numbers1:15 de Naftali, Airá, filho de Enã." 
+Numbers1:16 São esses os que foram chamados da comunidade, os líderes das tribos de seus pais, os chefes dos milhares de Israel." 
+Numbers1:17 Então Moisés e Arão convocaram esses homens designados pelo nome; 
+Numbers1:18 e, tendo reunido toda a comunidade no primeiro dia do segundo mês, declararam a linhagem deles segundo suas famílias, segundo a casa de seus pais, dando o nome de cada um dos que tinham vinte anos ou mais." 
+Numbers1:19 Moisés contou-os no deserto do Sinai, conforme o Senhor lhe havia ordenado." 
+Numbers1:20 Dos filhos de Rúben, o primogênito de Israel, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:21 os contados da tribo de Rúben foram quarenta e seis mil e quinhentos. 
+Numbers1:22 Dos filhos de Simeão, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:23 os contados da tribo de Simeão foram cinquenta e nove mil e trezentos. 
+Numbers1:24 Dos filhos de Gade, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:25 os contados da tribo de Gade foram quarenta e cinco mil seiscentos e cinquenta. 
+Numbers1:26 Dos filhos de Judá, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:27 os contados da tribo de Judá foram setenta e quatro mil e seiscentos. 
+Numbers1:28 Dos filhos de Issacar, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:29 os contados da tribo de Issacar foram cinquenta e quatro mil e quatrocentos. 
+Numbers1:30 Dos filhos de Zebulom, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:31 os contados da tribo de Zebulom foram cinquenta e sete mil e quatrocentos. 
+Numbers1:32 Dos filhos de José: dos filhos de Efraim, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:33 os contados da tribo de Efraim foram quarenta mil e quinhentos; 
+Numbers1:34 e dos filhos de Manassés, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:35 os contados da tribo de Manassés foram trinta e dois mil e duzentos. 
+Numbers1:36 Dos filhos de Benjamim, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:37 os contados da tribo de Benjamim foram trinta e cinco mil e quatrocentos. 
+Numbers1:38 Dos filhos de Dã, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:39 os contados da tribo de Dã foram sessenta e dois mil e setecentos. 
+Numbers1:40 Dos filhos de Aser, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:41 os contados da tribo de Aser foram quarenta e um mil e quinhentos. 
+Numbers1:42 Dos filhos de Naftali, as suas gerações, pelas suas famílias, segundo a casa de seus pais, registrados um a um pelo nome, todo homem com idade de vinte anos para cima, todos os que podiam sair à guerra;" 
+Numbers1:43 os contados da tribo de Naftali foram cinquenta e três mil e quatrocentos. 
+Numbers1:44 São esses os que foram contados por Moisés, por Arão e pelos líderes de Israel, que eram doze homens, cada um representando a casa de seus pais." 
+Numbers1:45 Assim, todos os contados dos israelitas, segundo a casa de seus pais, com idade de vinte anos para cima, todos os de Israel que podiam sair à guerra," 
+Numbers1:46 todos os contados foram seiscentos e três mil quinhentos e cinquenta. 
+Numbers1:47 Mas os levitas, segundo a tribo de seus pais, não foram contados entre eles;" 
+Numbers1:48 porque o Senhor tinha dito a Moisés: 
+Numbers1:49 Não contarás somente a tribo de Levi, nem incluirás o número deles entre os israelitas." 
+Numbers1:50 Tu encarregarás os levitas do tabernáculo do testemunho, de todos os seus utensílios e de tudo o que lhe pertence. Eles levarão o tabernáculo e todos os seus utensílios; administrarão o tabernáculo e acamparão ao seu redor." 
+Numbers1:51 Quando o tabernáculo tiver de partir, os levitas o desarmarão; e, quando tiver de ficar em um lugar, os levitas o armarão. Se um homem comum se aproximar dele, será morto." 
+Numbers1:52 Os israelitas acamparão, cada um no seu acampamento, cada um junto ao seu estandarte, segundo seus exércitos." 
+Numbers1:53 Mas os levitas acamparão ao redor do tabernáculo do testemunho, para que a ira não se acenda contra a comunidade dos israelitas. Por isso, os levitas cuidarão da guarda do tabernáculo do testemunho." 
+Numbers1:54 E os israelitas assim fizeram, conforme tudo que o Senhor havia ordenado a Moisés." 

@@ -1,0 +1,17 @@
+SongOfSongs1:1 Pieśń nad pieśniami Salomona. 
+SongOfSongs1:2 Pocałuj mnie mocno i namiętnie. Och, twe pieszczoty są lepsze niż wino." 
+SongOfSongs1:3 Przyjemne w zapachu są twoje olejki. Różanymi wonnościami tchnie twoje imię! Nic dziwnego, że szaleją za tobą dziewczęta!" 
+SongOfSongs1:4 Pociągnij mnie z sobą! Biegnijmy przed siebie! Wprowadź mnie, królu, do swojej sypialni! Cieszmy się sobą, oddajmy się rozkoszy, niech twa miłość nas upaja ponad wino! Ach, rację miał, kto ciebie pokochał!" 
+SongOfSongs1:5 Jestem śniada — lecz piękna, jerozolimskie panny, jak namioty Kedaru, jak zasłony przybytków Salomona." 
+SongOfSongs1:6 Jestem śniada — coś dziwnego? Przyglądało mi się słońce. Wszystko przez tych moich braci! Gdyż ze złości rozkazali mi strzec winnic — nie upilnowałam jednak swojej. 
+SongOfSongs1:7 Wyjaw mi, mój najdroższy, gdzie pasiesz? Gdzie postój zarządzasz w południe? Dlaczego jak ta z zasłoniętą twarzą mam krążyć przy stadach twoich towarzyszy?" 
+SongOfSongs1:8 Jeśli tego nie wiesz, najpiękniejsza z kobiet, wyrusz śladami owiec i paś swoje koźlęta przy siedzibach pasterzy!" 
+SongOfSongs1:9 Przyrównam cię, moja najdroższa, do klaczy wśród ogierów faraona!" 
+SongOfSongs1:10 Piękne są twoje policzki wśród klejnotów i twoja szyja zdobna koralami. 
+SongOfSongs1:11 Zrobimy ci jeszcze złote warkoczyki, tu i ówdzie powkładamy sreberka korali." 
+SongOfSongs1:12 Dopóki król spoczywa przy stole, mój nard wabi swoją wonią." 
+SongOfSongs1:13 Mój najdroższy jest mi wiązką mirry, ułożoną na noc między moimi piersiami." 
+SongOfSongs1:14 Mój kochany jest mi kiścią henny pochodzącej z winnic En-Gedi. 
+SongOfSongs1:15 Jakże jesteś piękna, o najdroższa! Jakże piękna — z oczami jak gołąbki." 
+SongOfSongs1:16 A ty jak przystojny, mój drogi, jak miły! Patrz, nasze łoże nurza się w zieleni!" 
+SongOfSongs1:17 Nasz pałac ma sufit cedrowy, jego krokwie są cyprysowe." 

@@ -1,0 +1,17 @@
+SongOfSongs1:1 Pieśń nad pieśniami Salomona. 
+SongOfSongs1:2 Niech mnie pocałuje pocałunkiem swych ust! Bo twoje pieszczoty są lepsze niż wino. 
+SongOfSongs1:3 Przyjemne w zapachu są twoje olejki! Rozlanym olejkiem jest [nawet] twe imię – dlatego kochają cię dziewczęta. 
+SongOfSongs1:4 Pociągnij mnie za sobą! Pobiegnijmy! Król wprowadził mnie do swoich sypialń! Radujmy się i weselmy się tobą! Nasyćmy się twą miłością nad wino! Słusznie cię pokochano! 
+SongOfSongs1:5 Śniada jestem, lecz piękna, jerozolimskie córki, jak namioty Kedaru, jak zasłony Salomona!" 
+SongOfSongs1:6 Nie przyglądajcie mi się, że jestem śniada, że napatrzyło mi się słońce. Synowie mojej matki rozgniewali się na mnie, zrobili ze mnie dozorczynię winnic – nie upilnowałam swojej winnicy." 
+SongOfSongs1:7 Powiedz mi ty, którego pokochała moja dusza, gdzie wypasasz, gdzie zarządzasz postój w południe? Bo dlaczego mam być jak ta zasłonięta przy stadach twoich towarzyszy?" 
+SongOfSongs1:8 Jeśli tego nie wiesz, najpiękniejsza z kobiet, wyrusz śladami owiec i paś swoje koźlęta przy siedzibach pasterzy!" 
+SongOfSongs1:9 Przyrównam cię, moja przyjaciółko, do klaczy wśród ogierów faraona!" 
+SongOfSongs1:10 Piękne są twoje policzki wśród plecionek, twoja szyja między koralami." 
+SongOfSongs1:11 Zrobimy ci [jeszcze] złote plecionki ze srebrnymi koralikami. 
+SongOfSongs1:12 Dopóki król jest przy swym [biesiadnym] stole, mój nard wydaje swą woń." 
+SongOfSongs1:13 Mój ukochany jest mi sakiewką mirry, ułożoną między moimi piersiami." 
+SongOfSongs1:14 Mój ukochany jest mi kiścią henny z winnic En-Gedi. 
+SongOfSongs1:15 Jakże jesteś piękna, moja przyjaciółko! Jakże jesteś piękna – twe oczy jak gołąbki." 
+SongOfSongs1:16 Jakże jesteś piękny, mój ukochany, jak miły! Jakże bujne zielenią nasze łoże!" 
+SongOfSongs1:17 Cedry są belkami naszych domów, cyprysy – naszymi krokwiami." 
